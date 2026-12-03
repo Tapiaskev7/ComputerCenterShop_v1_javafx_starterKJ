@@ -28,13 +28,18 @@ public class ProductDaoImplJDBC implements ProductDao {
 
 		// TODO RA2-ISSUE-02: obrir la connexio amb DriverManager i guardar-la a conn.
 		// Pista: usa url, user i password, i comprova com es declara el connector al pom.xml.
-		conn = DriverManager.getConnection( DEFAULT_DB_URL, DEFAULT_USER, DEFAULT_PASSWORD);
+		 conn = DriverManager.getConnection( DEFAULT_DB_URL, DEFAULT_USER, DEFAULT_PASSWORD);
+		
+		 // Comprobamos URL incorrecta ISSUE-11 
+		// System.out.println("URL utilizada: " + url);
+		// conn = DriverManager.getConnection(url, user, password);
 	}
 
 	@Override
 	public void disconnect() throws SQLException {
 		if (conn != null && !conn.isClosed()) {
 			conn.close();
+			System.out.println("Conexión cerrada: " + conn.isClosed());
 		}
 	}
 
