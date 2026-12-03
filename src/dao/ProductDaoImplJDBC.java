@@ -8,8 +8,9 @@ import java.sql.SQLFeatureNotSupportedException;
 import java.util.ArrayList;
 import java.sql.PreparedStatement;
 import java.sql.Statement;
+import java.sql.CallableStatement;
+ 
 import model.Amount;
-
 import model.Product;
 
 public class ProductDaoImplJDBC implements ProductDao {
@@ -196,8 +197,22 @@ public class ProductDaoImplJDBC implements ProductDao {
 
 	@Override
 	public boolean evaluateStockAlertWithProcedure(int stock) throws SQLException {
-		// TODO RA2-ISSUE-10: cridar STOCK_ALERT_LIMIT amb CallableStatement i parametre d'entrada.
-		throw pending("RA2-ISSUE-10 pendent: implementa procediment o alias amb CallableStatement.");
+
+	    try (CallableStatement cs = requireConnection()
+	            .prepareCall("{ ? = call STOCK_ALERT_LIMIT(?) }")) {
+
+	        // Registramos parametro de salida
+	        cs.registerOutParameter(1, java.sql.Types.INTEGER);
+
+	        // Asignamos parametro de entrada
+	        cs.setInt(2, stock);
+
+	        // Ejecutar funcion
+	        cs.execute();
+
+	        // Retornamos true si hay alerta
+	        return cs.getInt(1) == 1;
+	    }
 	}
 
 	public static int stockAlertLimit(int stock) {
