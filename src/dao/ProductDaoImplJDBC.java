@@ -162,9 +162,66 @@ public class ProductDaoImplJDBC implements ProductDao {
 
 	@Override
 	public void registerStockChange(String name, int unitsToAdd) throws SQLException {
-		// TODO RA2-ISSUE-09: desactivar autoCommit, actualitzar estoc, inserir historial, commit o rollback.
-		throw pending("RA2-ISSUE-09 pendent: implementa transaccio commit/rollback.");
-	}
+	    Connection connection = requireConnection();
+	   
+	        // Guardar el estado anterior de autoCommit
+		    boolean previousAutoCommit = connection.getAutoCommit();
+
+		    // Desactivar autoCommit
+		    connection.setAutoCommit(false);
+
+		    try {
+		        int productId;
+		        int currentStock;
+
+		        // Buscar producto
+		        String selectSql = "SELECT id, stock FROM products WHERE name = ?";
+		        try (PreparedStatement pstmt = connection.prepareStatement(selectSql)) {
+		            pstmt.setString(1, name);
+
+		            try (ResultSet rs = pstmt.executeQuery()) {
+		                if (rs.next()) {
+		                    productId = rs.getInt("id");
+		                    currentStock = rs.getInt("stock");
+		                } else {
+		                    throw new SQLException("No existe el producto: " + name);
+		                }
+		            }
+		        }
+
+		        // Actualizar stock
+		        int newStock = currentStock + unitsToAdd;
+		        String updateSql = "UPDATE products SET stock = ?, available = ? WHERE id = ?";
+
+		        try (PreparedStatement pstmt = connection.prepareStatement(updateSql)) {
+		            pstmt.setInt(1, newStock);
+		            pstmt.setBoolean(2, newStock > 0);
+		            pstmt.setInt(3, productId);
+		            pstmt.executeUpdate();
+		        }
+
+		        // Insertar registro en inventory_history
+		        String insertSql = "INSERT INTO inventory_history (product_id, units_added) VALUES (?, ?)";
+
+		        try (PreparedStatement pstmt = connection.prepareStatement(insertSql)) {
+		            pstmt.setInt(1, productId);
+		            pstmt.setInt(2, unitsToAdd);
+		            pstmt.executeUpdate();
+		        }
+
+		        // Confirmar cambios
+		        connection.commit();
+
+		    } catch (SQLException error) {
+		        // Deshacer los cambios si hay un error
+		        connection.rollback();
+		        throw error;
+
+		    } finally {
+		        // Restaurar el estado anterior de autoCommit
+		        connection.setAutoCommit(previousAutoCommit);
+		    }
+		}	
 
 	@Override
 	public boolean evaluateStockAlertWithProcedure(int stock) throws SQLException {

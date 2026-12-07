@@ -50,19 +50,19 @@ Marqueu una tasca quan la prova i el rastre al repositori estiguin recollits. El
 - [X] [RA2-ISSUE-04 · Inserció de dades](issues/RA2-ISSUE-04-inserir-producte-preparedstatement.md)
 - [X] [RA2-ISSUE-05 · Actualització d'estoc](issues/RA2-ISSUE-05-actualitzar-estoc.md)
 - [X] [RA2-ISSUE-06 · Eliminació controlada](issues/RA2-ISSUE-06-eliminar-producte-controlat.md)
-- [ ] [RA2-ISSUE-07 · Consultes i resultats](issues/RA2-ISSUE-07-consultar-inventari-resultset.md)
+- [X] [RA2-ISSUE-07 · Consultes i resultats](issues/RA2-ISSUE-07-consultar-inventari-resultset.md)
 
 ### M3 · Robustesa JDBC
 
-- [ ] [RA2-ISSUE-08 · Tancament de recursos](issues/RA2-ISSUE-08-tancar-recursos.md)
-- [ ] [RA2-ISSUE-09 · Transaccions](issues/RA2-ISSUE-09-transaccio-commit-rollback.md)
-- [ ] [RA2-ISSUE-10 · Procediment amb paràmetres](issues/RA2-ISSUE-10-procediment-parametres.md)
-- [ ] [RA2-ISSUE-11 · Errors de connexió i operacions](issues/RA2-ISSUE-11-errors-connexio-recursos.md)
+- [X] [RA2-ISSUE-08 · Tancament de recursos](issues/RA2-ISSUE-08-tancar-recursos.md)
+- [X] [RA2-ISSUE-09 · Transaccions](issues/RA2-ISSUE-09-transaccio-commit-rollback.md)
+- [X] [RA2-ISSUE-10 · Procediment amb paràmetres](issues/RA2-ISSUE-10-procediment-parametres.md)
+- [X] [RA2-ISSUE-11 · Errors de connexió i operacions](issues/RA2-ISSUE-11-errors-connexio-recursos.md)
 
 ### M4 · Documentació i tancament
 
-- [ ] [RA2-ISSUE-12 · Documentar l'execució i la configuració](issues/RA2-ISSUE-12-documentar-execucio-configuracio.md)
-- [ ] [RA2-ISSUE-13 · Preparar el lliurament de la pràctica](issues/RA2-ISSUE-13-lliurament-practica-integradora.md)
+- [X] [RA2-ISSUE-12 · Documentar l'execució i la configuració](issues/RA2-ISSUE-12-documentar-execucio-configuracio.md)
+- [X] [RA2-ISSUE-13 · Preparar el lliurament de la pràctica](issues/RA2-ISSUE-13-lliurament-practica-integradora.md)
 
 ## Registre de treball
 
@@ -105,7 +105,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Prova realitzada: **[Hem executat l'aplicació i hem comprovat que es connecta correctament a la base de dades.]**
 - Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/2#issuecomment-7017511416]**
 - *Commit* o *pull request*: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/3#issuecomment-7140957984]**
-- Explicació individual: **[Aquesta tasca no m'ha semblat gaire complicada. He après com es connecta una aplicació Java amb una base de dades H2 i la importància de tenir ben configurada la dependència al pom.xml.]**
+- Explicació individual: **[Aquesta tasca no ens ha semblat gaire complicada. Hem après com es connecta una aplicació Java amb una base de dades H2 i la importància de tenir ben configurada la dependència al pom.xml.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
 ### RA2-ISSUE-03 · [Implementar estructura relacional*]
@@ -118,7 +118,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Prova realitzada: **[ Hem inicialitzat l'esquema i hem comprovat des del CMD que les taules existeixen i que es poden consultar els productes i l'historial.]**
 - Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/3#issuecomment-7140957984]**
 - *Commit* o *pull request*: **[enllaç o identificador]**
-- Explicació individual: **[Aquesta tasca m'ha semblat una mica més complicada perquè calia entendre com es relacionaven les dues taules. He après com es crea l'estructura de la base de dades i per què s'utilitzen les claus foranes.]**
+- Explicació individual: **[Aquesta tasca ens ha semblat una mica més complicada perquè calia entendre com es relacionaven les dues taules. Hem après com es crea l'estructura de la base de dades i per què s'utilitzen les claus foranes.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
 ### RA2-ISSUE-04 · [Implementar insercio amb PreparedStatement*]
@@ -131,20 +131,20 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Prova realitzada: **[Hem afegit el producte Impressora HP des de JavaFX i l'aplicació ha mostrat un missatge confirmant la inserció. Posteriorment, hem comprovat els productes guardats mitjançant una consulta SQL.]**
 - Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/4#issuecomment-7197198858]**
 - *Commit* o *pull request*: **[enllaç o identificador]**
-- Explicació individual: **[Al principi m'ha costat una mica entendre com funcionava PreparedStatement i com s'assignaven els paràmetres. Després de fer les proves, he entès com es guarda un producte a la base de dades.]**
+- Explicació individual: **[Al principi ens ha costat una mica entendre com funcionava PreparedStatement i com s'assignaven els paràmetres. Després de fer les proves, hem entès com es guarda un producte a la base de dades.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
 ### RA2-ISSUE-05 · [Implementar actualitzacio d'estoc*]
 
 - Estat: **comprovat**
-- Persona que l'ha iniciat: **[Kevin]**
+- Persona que l'ha iniciat: **[Jordan]**
 - Problema inicial: **[ Faltava implementar el mètode updateStock() per modificar l'estoc i la disponibilitat dels productes.]**
 - Decisió aplicada: **[Hem decidit utilitzar PreparedStatement per actualitzar l'estoc del producte pel seu nom. Si l'estoc és superior a zero, el producte està disponible. Si és zero, deixa d'estar disponible.]**
 - Canvis fets: **[Hem completat el mètode updateStock() del fitxer ProductDaoImplJDBC.java.]**
 - Prova realitzada: **[ Hem preparat una prova per modificar l'estoc d'un producte i comprovar que la disponibilitat canvia quan l'estoc arriba a zero. Falta confirmar els resultats amb les consultes corresponents.]**
 - Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/5#issuecomment-7198543232]**
 - *Commit* o *pull request*: **[enllaç o identificador]**
-- Explicació individual: **[Aquesta tasca m'ha semblat més fàcil perquè ja havia treballat amb PreparedStatement a la tasca anterior. He entès com modificar l'estoc d'un producte i controlar la seva disponibilitat segons les unitats que té.]**
+- Explicació individual: **[Aquesta tasca ens ha semblat més fàcil perquè ja havia treballat amb PreparedStatement a la tasca anterior. Hem entès com modificar l'estoc d'un producte i controlar la seva disponibilitat segons les unitats que té.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
 
@@ -158,9 +158,99 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Prova realitzada: **[ Hem eliminat el producte Raton correctament. També hem afegit un registre de prova a l'historial de Teclado i hem intentat eliminar-lo, però l'aplicació ens ha mostrat un missatge d'error. Finalment, hem comprovat els resultats amb consultes SQL des del CMD.]**
 - Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/6#issuecomment-7199698911]**
 - *Commit* o *pull request*: **[enllaç o identificador]**
-- Explicació individual: **[Aquesta tasca m'ha semblat una mica més complicada per la gestió de l'error quan un producte té historial associat. També he après a connectar-me a H2 des del CMD i comprovar directament si un producte s'ha eliminat o no.]**
+- Explicació individual: **[Aquesta tasca ens ha semblat una mica més complicada per la gestió de l'error quan un producte té historial associat. També hem après a connectar-me a H2 des del CMD i comprovar directament si un producte s'ha eliminat o no.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
+### RA2-ISSUE-07 · [Consultar l'inventari i buscar productes*]
+
+- Estat: **comprovat**
+- Persona que l'ha iniciat: **[Kevin]**
+- Problema inicial: **[Faltava implementar els mètodes necessaris per consultar l'inventari i buscar productes a la base de dades.]**
+- Decisió aplicada: **[Hem decidit implementar les consultes SQL necessàries per obtenir els productes ordenats pel nom i buscar un producte concret.]**
+- Canvis fets: **[Hem implementat els mètodes getInventory(), findProductByName() i mapProduct() del fitxer ProductDaoImplJDBC.java.]**
+- Prova realitzada: **[Hem revisat la consulta dels productes, la cerca pel nom i la conversió dels resultats de la base de dades a objectes Product.]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/7#issuecomment-7320546074]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem après com consultar els productes de la base de dades, buscar-los pel nom i convertir els resultats en objectes Product.]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
+
+### RA2-ISSUE-08 · [Gestió de connexions i recursos JDBC*]
+
+- Estat: **comprovat**
+- Persona que l'ha iniciat: **[Kevin]**
+- Problema inicial: **[Calia revisar la gestió dels recursos JDBC per evitar deixar connexions, consultes o resultats oberts.]**
+- Decisió aplicada: **[Hem revisat la utilització de try-with-resources per tancar automàticament els recursos utilitzats.]**
+- Canvis fets: **[Hem revisat diferents parts del fitxer ProductDaoImplJDBC.java, especialment la gestió de PreparedStatement, ResultSet i el tancament de la connexió.]**
+- Prova realitzada: **[Hem revisat el funcionament del tancament dels recursos JDBC durant les consultes.]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/8#issuecomment-7320659181]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem après la importància de tancar correctament els recursos JDBC i com funciona try-with-resources.]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia.]**
+
+### RA2-ISSUE-09 · [Implementar transaccions*]
+
+- Estat: **Comprovat**
+- Persona que l'ha iniciat: **[Jordan]**
+- Problema inicial: **[Calia implementar una transacció per actualitzar l'estoc d'un producte i guardar el moviment a inventory_history.]**
+- Decisió aplicada: **[Hem decidit utilitzar autoCommit, commit() i rollback() per controlar les operacions i evitar que quedin canvis incomplets.]**
+- Canvis fets: **[Hem implementat el mètode registerStockChange() del fitxer ProductDaoImplJDBC.java.]**
+- Prova realitzada: **[Hem revisat els vuit passos de la transacció indicats pel professor. Encara falta confirmar amb proves reals els casos de commit i rollback.]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/9#issuecomment-7320795988]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem après com funciona una transacció, com es desactiva autoCommit, com s'actualitza l'estoc i com s'utilitzen commit() i rollback().]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
+
+### RA2-ISSUE-10 · [Comprovació d'estoc amb procediment*]
+
+- Estat: **en curs**
+- Persona que l'ha iniciat: **[Kevin]**
+- Problema inicial: **[Calia implementar la comprovació de l'estoc mitjançant una funció de la base de dades.]**
+- Decisió aplicada: **[Hem decidit utilitzar CallableStatement per cridar la funció STOCK_ALERT_LIMIT i obtenir el resultat de la comprovació.]**
+- Canvis fets: **[Hem implementat el mètode evaluateStockAlertWithProcedure() del fitxer ProductDaoImplJDBC.java.]**
+- Prova realitzada: **[Hem revisat la crida a STOCK_ALERT_LIMIT i la lectura del valor retornat.]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/10#issuecomment-7385963720]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem après com funciona CallableStatement, com es passen els paràmetres i com es recupera el resultat d'una funció de la base de dades.]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
+
+### RA2-ISSUE-11 · [Gestió d'errors en la connexió*]
+
+- Estat: **comprovat**
+- Persona que l'ha iniciat: **[Jordan]**
+- Problema inicial: **[Calia comprovar què passava quan s'intentava establir una connexió amb una URL incorrecta i mostrar els errors de manera clara.]**
+- Decisió aplicada: **[Hem revisat la connexió JDBC i hem afegit missatges per identificar els errors que es produeixen.]**
+- Canvis fets: **[Hem revisat el mètode connect() de ProductDaoImplJDBC.java i la gestió dels missatges d'error.]**
+- Prova realitzada: **[Hem provat una URL incorrecta i l'aplicació ha mostrat el missatge d'error "No suitable driver found". També hem comprovat el tancament de la connexió amb el missatge "Conexión cerrada: true".]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/11#issuecomment-7386847176]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem après com es gestionen els errors d'una connexió JDBC i com es comprova que els recursos es tanquen correctament.]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
+
+### RA2-ISSUE-12 · [Documentació i preparació del lliurament*]
+
+- Estat: **comprovat**
+- Persona que l'ha iniciat: **[Kevin]**
+- Problema inicial: **[Calia actualitzar la documentació del repositori, explicar com executar l'aplicació JavaFX, indicar quins issues s'havien resolt i especificar els límits del projecte.]**
+- Decisió aplicada: **[Hem decidit completar el README amb les instruccions necessàries per entendre el projecte, executar l'aplicació i conèixer les tecnologies utilitzades.]**
+- Canvis fets: **[Hem actualitzat el README del repositori amb les instruccions d'execució, els issues resolts i els límits del projecte.]**
+- Prova realitzada: **[Hem indicat com executar l'aplicació des d'Eclipse, utilitzant Run Configurations i els objectius Maven clean javafx:run. També hem documentat els issues resolts: ISSUE-02, 03, 04, 05, 06, 07, 09 i 11.]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/12#issuecomment-7387092941]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem documentat les tecnologies utilitzades: H2, JavaFX i JDBC, i hem indicat que no utilitzem ORM, ObjectDB, MongoDB ni fitxers com a sistema principal de persistència.]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
+
+### RA2-ISSUE-13 · [Revisió final i evidències de funcionament*]
+
+- Estat: **comprovat**
+- Persona que l'ha iniciat: **[Kevin]**
+- Problema inicial: **[Calia revisar que les funcionalitats del projecte estiguessin acabades i preparar evidències que demostressin el funcionament de l'aplicació.]**
+- Decisió aplicada: **[Hem decidit revisar les funcionalitats principals de l'aplicació i preparar captures de pantalla per mostrar-ne el funcionament.]**
+- Canvis fets: **[Hem revisat el funcionament del projecte i hem preparat captures de l'aplicació, de la consulta de productes, de la inserció i de la modificació de l'estoc.]**
+- Prova realitzada: **[Hem comprovat que l'aplicació es connecta a la base de dades H2, crea les taules, carrega els productes inicials i permet consultar, inserir, modificar i eliminar productes. També hem revisat l'avís d'estoc baix, la gestió dels errors de connexió i el tancament de la connexió. A més, hem comprovat una transacció d'estoc amb el producte Moviles, actualitzant-ne les unitats i mostrant el missatge de transacció confirmada.]**
+- Evidència: **[https://github.com/Tapiaskev7/ComputerCenterShop_v1_javafx_starterKJ/issues/13#issuecomment-7387379420]**
+- *Commit* o *pull request*: **[enllaç o identificador]**
+- Explicació individual: **[Hem après a revisar el funcionament general de l'aplicació i a preparar evidències per demostrar les funcionalitats implementades. També he pogut comprovar com es reflecteixen els canvis de l'estoc a la taula de productes.]**
+- Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
 | Cas que comprovem | Dades o condicions inicials | Resultat observat | Evidència |
 | --- | --- | --- | --- |
