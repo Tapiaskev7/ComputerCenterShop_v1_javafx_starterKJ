@@ -161,7 +161,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Aquesta tasca ens ha semblat una mica més complicada per la gestió de l'error quan un producte té historial associat. També hem après a connectar-me a H2 des del CMD i comprovar directament si un producte s'ha eliminat o no.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
-### RA2-ISSUE-07 · [Consultar l'inventari i buscar productes*]
+### RA2-ISSUE-07 · [Implementar consultes i mapatge ResultSet*]
 
 - Estat: **comprovat**
 - Persona que l'ha iniciat: **[Kevin]**
@@ -174,7 +174,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Hem après com consultar els productes de la base de dades, buscar-los pel nom i convertir els resultats en objectes Product.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
-### RA2-ISSUE-08 · [Gestió de connexions i recursos JDBC*]
+### RA2-ISSUE-08 · [Implementar tancament segur de recursos*]
 
 - Estat: **comprovat**
 - Persona que l'ha iniciat: **[Kevin]**
@@ -187,7 +187,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Hem après la importància de tancar correctament els recursos JDBC i com funciona try-with-resources.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia.]**
 
-### RA2-ISSUE-09 · [Implementar transaccions*]
+### RA2-ISSUE-09 · [Implementar transaccio commit/rollback*]
 
 - Estat: **Comprovat**
 - Persona que l'ha iniciat: **[Jordan]**
@@ -200,9 +200,9 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Hem après com funciona una transacció, com es desactiva autoCommit, com s'actualitza l'estoc i com s'utilitzen commit() i rollback().]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
-### RA2-ISSUE-10 · [Comprovació d'estoc amb procediment*]
+### RA2-ISSUE-10 · [Implementar procediment o alias amb parametres*]
 
-- Estat: **en curs**
+- Estat: **Comprovat**
 - Persona que l'ha iniciat: **[Kevin]**
 - Problema inicial: **[Calia implementar la comprovació de l'estoc mitjançant una funció de la base de dades.]**
 - Decisió aplicada: **[Hem decidit utilitzar CallableStatement per cridar la funció STOCK_ALERT_LIMIT i obtenir el resultat de la comprovació.]**
@@ -213,7 +213,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Hem après com funciona CallableStatement, com es passen els paràmetres i com es recupera el resultat d'una funció de la base de dades.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
-### RA2-ISSUE-11 · [Gestió d'errors en la connexió*]
+### RA2-ISSUE-11 · [Millorar errors de connexio i operacions*]
 
 - Estat: **comprovat**
 - Persona que l'ha iniciat: **[Jordan]**
@@ -226,7 +226,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Hem après com es gestionen els errors d'una connexió JDBC i com es comprova que els recursos es tanquen correctament.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
-### RA2-ISSUE-12 · [Documentació i preparació del lliurament*]
+### RA2-ISSUE-12 · [Documentar execucio i configuracio*]
 
 - Estat: **comprovat**
 - Persona que l'ha iniciat: **[Kevin]**
@@ -239,7 +239,7 @@ Dupliqueu aquest bloc per a cada *issue* que completeu. Escriviu amb les vostres
 - Explicació individual: **[Hem documentat les tecnologies utilitzades: H2, JavaFX i JDBC, i hem indicat que no utilitzem ORM, ObjectDB, MongoDB ni fitxers com a sistema principal de persistència.]**
 - Ús d'IA, si n'hi ha hagut: **[consulta feta, ajuda rebuda i comprovació pròpia]**
 
-### RA2-ISSUE-13 · [Revisió final i evidències de funcionament*]
+### RA2-ISSUE-13 · [ Preparar lliurament de practica integradora*]
 
 - Estat: **comprovat**
 - Persona que l'ha iniciat: **[Kevin]**
