@@ -8,7 +8,9 @@ import java.sql.SQLFeatureNotSupportedException;
 import java.util.ArrayList;
 import java.sql.PreparedStatement;
 import java.sql.Statement;
-
+import java.sql.CallableStatement;
+ 
+import model.Amount;
 import model.Product;
 
 public class ProductDaoImplJDBC implements ProductDao {
@@ -33,6 +35,7 @@ public class ProductDaoImplJDBC implements ProductDao {
 	public void disconnect() throws SQLException {
 		if (conn != null && !conn.isClosed()) {
 			conn.close();
+			System.out.println("Conexión cerrada: " + conn.isClosed());
 		}
 	}
 
@@ -100,13 +103,40 @@ public class ProductDaoImplJDBC implements ProductDao {
 	@Override
 	public ArrayList<Product> getInventory() throws SQLException {
 		// TODO RA2-ISSUE-07: executar SELECT ordenat i convertir cada fila en Product amb mapProduct().
-		throw pending("RA2-ISSUE-07 pendent: implementa consulta d'inventari i recorregut de ResultSet.");
-	}
+		String sql = "SELECT * FROM products ORDER BY name ASC";
+		
+		 ArrayList<Product> products = new ArrayList<>();
+
+		    try (PreparedStatement pstmt = requireConnection().prepareStatement(sql);
+		         ResultSet resultSet = pstmt.executeQuery()) {
+
+		        while (resultSet.next()) {
+		        	products.add(mapProduct(resultSet));
+
+		        }
+		    }
+
+		    return products;
+		}
 
 	@Override
 	public Product findProductByName(String name) throws SQLException {
 		// TODO RA2-ISSUE-07: buscar per nom amb PreparedStatement i retornar null si no hi ha resultat.
-		throw pending("RA2-ISSUE-07 pendent: implementa consulta parametritzada per nom.");
+		String sql = "SELECT * FROM products WHERE name = ?";
+
+	    try (PreparedStatement pstmt = requireConnection().prepareStatement(sql)) {
+
+	        pstmt.setString(1, name);
+
+	        try (ResultSet resultSet = pstmt.executeQuery()) {
+
+	            if (resultSet.next()) {
+	                return mapProduct(resultSet);
+	            }
+	        }
+	    }
+
+	    return null;
 	}
 
 	@Override
@@ -225,8 +255,22 @@ public class ProductDaoImplJDBC implements ProductDao {
 
 	@Override
 	public boolean evaluateStockAlertWithProcedure(int stock) throws SQLException {
-		// TODO RA2-ISSUE-10: cridar STOCK_ALERT_LIMIT amb CallableStatement i parametre d'entrada.
-		throw pending("RA2-ISSUE-10 pendent: implementa procediment o alias amb CallableStatement.");
+
+	    try (CallableStatement cs = requireConnection()
+	            .prepareCall("{ ? = call STOCK_ALERT_LIMIT(?) }")) {
+
+	        // Registramos parametro de salida
+	        cs.registerOutParameter(1, java.sql.Types.INTEGER);
+
+	        // Asignamos parametro de entrada
+	        cs.setInt(2, stock);
+
+	        // Ejecutar funcion
+	        cs.execute();
+
+	        // Retornamos true si hay alerta
+	        return cs.getInt(1) == 1;
+	    }
 	}
 
 	public static int stockAlertLimit(int stock) {
@@ -235,8 +279,17 @@ public class ProductDaoImplJDBC implements ProductDao {
 
 	private Product mapProduct(ResultSet resultSet) throws SQLException {
 		// TODO RA2-ISSUE-07: crear Product amb name, wholesaler_price, available, stock i assignar id.
-		throw pending("RA2-ISSUE-07 pendent: implementa mapatge de ResultSet a Product.");
-	}
+		    Product product = new Product(
+		            resultSet.getString("name"),
+		            new Amount(resultSet.getDouble("wholesaler_price")),
+		            resultSet.getBoolean("available"),
+		            resultSet.getInt("stock")
+		    );
+
+		    product.setId(resultSet.getInt("id"));
+
+		    return product;
+		}
 
 	private SQLFeatureNotSupportedException pending(String message) {
 		return new SQLFeatureNotSupportedException(message);
